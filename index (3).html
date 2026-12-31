@@ -1,0 +1,1236 @@
+<!DOCTYPE html>
+<!-- saved from url=(0056)#gioi-thieu -->
+<html lang="vi" data-theme="peach"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nguyễn Hương Quyên — Hồ sơ học tập · VNU-UMP</title>
+  <meta name="description" content="Hồ sơ học tập môn Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo (VNU1001) — Nguyễn Hương Quyên, Ngành Dược học, VNU-UMP.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23FFE4EC'/%3E%3Cpath d='M32 15c4 7 13 7 13 15 0 6-6 9-13 17-7-8-13-11-13-17 0-8 9-8 13-15z' fill='%23E87A90'/%3E%3Ccircle cx='32' cy='29' r='4' fill='%23FFFBF7'/%3E%3C/svg%3E">
+
+  <!-- Vietnamese-friendly Google Fonts for Peach Blossom Diary -->
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Lora:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="./Nguyễn Hương Quyên — Hồ sơ học tập · VNU-UMP_files/css2" rel="stylesheet">
+
+  <link rel="stylesheet" href="./Nguyễn Hương Quyên — Hồ sơ học tập · VNU-UMP_files/styles.css">
+  <style>
+    /* Minimal style only for the added text inside project cards & modal */
+    .project-extra-text {
+      margin: 12px 0 14px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.55);
+      border: 1px dashed rgba(232, 122, 144, 0.35);
+      font-size: 0.88rem;
+      line-height: 1.55;
+      color: inherit;
+    }
+    .project-extra-text summary {
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.86rem;
+      user-select: none;
+    }
+    .project-extra-text h4 {
+      margin: 10px 0 4px;
+      font-size: 0.92rem;
+      font-weight: 700;
+    }
+    .project-extra-text p {
+      margin: 0;
+    }
+    .pdf-modal,
+    .pdf-modal *,
+    .modal-detail-block,
+    .modal-detail-block p,
+    .modal-detail-block h4 {
+      font-family: "Be Vietnam Pro", "Segoe UI", Roboto, Arial, sans-serif;
+    }
+    .modal-detail-block {
+      padding: 16px 20px;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+      background: #fffaf7;
+      max-height: 36vh;
+      overflow-y: auto;
+      font-size: 0.92rem;
+      line-height: 1.65;
+      color: #3d2c2e;
+    }
+    .modal-detail-block h4 {
+      margin: 12px 0 4px;
+      font-family: "Lora", "Be Vietnam Pro", Georgia, serif;
+      font-size: 1rem;
+      font-weight: 600;
+      color: #2d1e21;
+    }
+    .modal-detail-block h4:first-child { margin-top: 0; }
+    .modal-detail-block p { margin: 0; }
+    .project-extra-text,
+    .project-extra-text * {
+      font-family: "Be Vietnam Pro", "Segoe UI", Roboto, Arial, sans-serif;
+    }
+    /* Smoothness polish */
+    html {
+      scroll-behavior: smooth;
+    }
+    .project-card,
+    .dream-card,
+    .btn,
+    .nav-link {
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, background-color 0.22s ease, opacity 0.22s ease;
+    }
+    .project-extra-text summary {
+      transition: opacity 0.2s ease;
+    }
+    .project-extra-text summary:hover {
+      opacity: 0.78;
+    }
+    .project-extra-text[open] > *:not(summary) {
+      animation: softFadeIn 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .pdf-modal.is-open .pdf-backdrop {
+      animation: fadeBackdrop 0.24s ease forwards;
+    }
+    .pdf-modal.is-open .pdf-dialog {
+      animation: popDialog 0.3s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes softFadeIn {
+      from { opacity: 0; transform: translateY(-4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeBackdrop {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes popDialog {
+      from { opacity: 0; transform: translateY(14px) scale(0.985); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    /* Paged / Chapter stepper bar & optional page-by-page navigation */
+    .page-stepper-wrap {
+      position: sticky;
+      top: 68px;
+      z-index: 40;
+      margin: 18px auto 0;
+      padding: 0 16px;
+      max-width: 1120px;
+    }
+    .page-stepper {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 14px;
+      padding: 10px 16px;
+      border-radius: 999px;
+      background: rgba(255, 251, 247, 0.88);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(232, 122, 144, 0.28);
+      box-shadow: 0 8px 24px rgba(232, 122, 144, 0.12);
+      font-family: "Be Vietnam Pro", "Segoe UI", Roboto, Arial, sans-serif;
+    }
+    .page-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+    .page-tab-btn {
+      appearance: none;
+      border: 1px solid transparent;
+      background: transparent;
+      color: #4a3538;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.22s ease;
+    }
+    .page-tab-btn:hover {
+      background: rgba(255, 228, 236, 0.7);
+    }
+    .page-tab-btn.is-active {
+      background: #e87a90;
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(232, 122, 144, 0.32);
+    }
+    .page-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .page-mode-toggle {
+      appearance: none;
+      border: 1px solid rgba(232, 122, 144, 0.35);
+      background: #fff;
+      color: #4a3538;
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .page-mode-toggle.is-paged {
+      background: #ffe4ec;
+      border-color: #e87a90;
+      color: #9e2a45;
+    }
+    .page-nav-btn {
+      appearance: none;
+      border: 1px solid rgba(232, 122, 144, 0.35);
+      background: #fff;
+      color: #4a3538;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .page-nav-btn:hover:not(:disabled) {
+      background: #ffe4ec;
+    }
+    .page-nav-btn:disabled {
+      opacity: 0.42;
+      cursor: not-allowed;
+    }
+    /* Paged mode hides non-active page sections so user reads Trang 1 -> 2 -> 3 -> 4 -> 5 */
+    body.is-paged-mode [data-page-section] {
+      display: none;
+    }
+    body.is-paged-mode [data-page-section].is-current-page {
+      display: block;
+      animation: pageFadeIn 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .page-bottom-pager {
+      display: none;
+      max-width: 1120px;
+      margin: 28px auto 12px;
+      padding: 14px 18px;
+      border-radius: 20px;
+      background: rgba(255, 251, 247, 0.92);
+      border: 1px solid rgba(232, 122, 144, 0.26);
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-family: "Be Vietnam Pro", "Segoe UI", Roboto, Arial, sans-serif;
+    }
+    body.is-paged-mode .page-bottom-pager {
+      display: flex;
+    }
+    @keyframes pageFadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="page-ready">
+  <!-- Top scroll progress ribbon -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true" style="width: 0.857437%;"></div>
+
+  <!-- Ambient pastel animated background layers -->
+  <div class="aurora-bg" aria-hidden="true">
+    <span class="aurora-blob blob-1"></span>
+    <span class="aurora-blob blob-2"></span>
+    <span class="aurora-blob blob-3"></span>
+    <span class="aurora-blob blob-4"></span>
+  </div>
+  <div class="paper-grid-bg" aria-hidden="true"></div>
+  <canvas id="ambient-canvas" aria-hidden="true" width="1366" height="599"></canvas>
+
+  <!-- Auto-playing Peach Blossom Diary Preloader (no click needed) -->
+  <div class="preloader is-parting is-done" id="preloader" role="status" aria-live="polite" aria-label="Đang mở hồ sơ học tập Nguyễn Hương Quyên">
+    <div class="preloader-scene scene-peach" aria-hidden="true">
+      <div class="diary-card-frame">
+        <div class="bow-bloom">
+          <svg viewBox="0 0 160 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M80 50 C55 18, 14 20, 18 52 C22 76, 56 68, 80 54 Z" fill="#F497B6" stroke="#E87A90" stroke-width="2.5"></path>
+            <path d="M80 50 C105 18, 146 20, 142 52 C138 76, 104 68, 80 54 Z" fill="#FFC9B9" stroke="#E87A90" stroke-width="2.5"></path>
+            <path d="M74 56 L50 98 L66 90 L78 60 Z" fill="#F497B6" opacity="0.9"></path>
+            <path d="M86 56 L110 98 L94 90 L82 60 Z" fill="#FFC9B9" opacity="0.9"></path>
+            <circle cx="80" cy="52" r="11" fill="#FFFBF7" stroke="#E87A90" stroke-width="2.5"></circle>
+            <circle cx="80" cy="52" r="4.5" fill="#F497B6"></circle>
+          </svg>
+        </div>
+        <div class="diary-sparkles">
+          <span>♡</span><span>✿</span><span>♡</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="preloader-center">
+      <div class="preloader-badge" id="preloader-badge">🎀 Phương án 2 · Peach Blossom Diary</div>
+      <h2 class="preloader-name">Nguyễn Hương Quyên</h2>
+      <p class="preloader-sub">Hồ sơ học tập · Ngành Dược học · VNU-UMP</p>
+      <div class="preloader-bar" aria-hidden="true">
+        <span class="preloader-bar-fill"></span>
+      </div>
+      <button type="button" class="preloader-skip" id="preloader-skip">Mở ngay ✦</button>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header is-scrolled" id="site-header">
+    <div class="container header-inner">
+      <a href="#gioi-thieu" class="brand" aria-label="Hồ sơ học tập Nguyễn Hương Quyên">
+        <span class="brand-emblem" aria-hidden="true">
+          <svg class="emblem-svg" viewBox="0 0 32 32" fill="none">
+            <circle cx="16" cy="16" r="15" fill="var(--blush)" stroke="var(--pink)" stroke-width="1.5"></circle>
+            <path d="M16 7 C18.5 11.5, 24 12, 24 17 C24 21, 19.5 23.5, 16 25.5 C12.5 23.5, 8 21, 8 17 C8 12, 13.5 11.5, 16 7 Z" fill="var(--accent)" opacity="0.88"></path>
+            <circle cx="16" cy="16" r="2.8" fill="#FFFFFF"></circle>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Nguyễn Hương Quyên</strong>
+          <small>Hồ sơ học tập · VNU1001</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Điều hướng chính">
+        <a href="#gioi-thieu" class="nav-link is-active">Giới thiệu</a>
+        <a href="#ky-nang" class="nav-link">Kỹ năng</a>
+        <a href="#du-an" class="nav-link">Dự án</a>
+        <a href="#tong-ket" class="nav-link">Tổng kết</a>
+        <a href="#lien-he" class="nav-link">Liên hệ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#du-an" class="header-pill-cta">
+          <span>6 Bài tập</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+        </a>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Mở menu điều hướng" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-stepper-wrap" id="page-stepper-wrap" aria-label="Điều hướng từng trang">
+      <div class="page-stepper">
+        <div class="page-tabs" role="tablist">
+          <button type="button" class="page-tab-btn is-active" data-goto-page="1">Trang 1 · Giới thiệu</button>
+          <button type="button" class="page-tab-btn" data-goto-page="2">Trang 2 · Dự án</button>
+          <button type="button" class="page-tab-btn" data-goto-page="3">Trang 3 · Tổng kết</button>
+          <button type="button" class="page-tab-btn" data-goto-page="4">Trang 4 · Liên hệ</button>
+        </div>
+        <div class="page-controls">
+          <button type="button" class="page-mode-toggle is-paged" id="toggle-page-mode" title="Chuyển giữa chế độ từng trang và cuộn liền mạch">Chế độ: Từng trang</button>
+          <button type="button" class="page-nav-btn" id="prev-page-btn" disabled>← Trang trước</button>
+          <button type="button" class="page-nav-btn" id="next-page-btn">Trang sau →</button>
+        </div>
+      </div>
+    </div>
+    <!-- HERO SECTION -->
+    <section class="hero-section is-current-page" id="gioi-thieu" data-page-section="1" data-page-label="Trang 1 · Giới thiệu" aria-label="1. Trang Giới thiệu">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow hero-stagger" style="--stagger: 1">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            01 / TRANG GIỚI THIỆU · VNU1001 · VNU-UMP
+          </div>
+
+          <h1 class="hero-title hero-stagger" style="--stagger: 2">
+            Nguyễn Hương Quyên
+          </h1>
+
+          <p class="hero-script-note hero-stagger" style="--stagger: 3">
+            Nhật ký công nghệ số &amp; hành trình Dược học ✿
+          </p>
+
+          <p class="hero-desc hero-stagger" style="--stagger: 4">
+            Sinh viên Ngành Dược học tại Trường Đại học Y Dược, Đại học Quốc gia Hà Nội. Một không gian lưu giữ chậm rãi và khoa học những kiến thức, kỹ năng số cùng sáu bài thực hành xuyên suốt học phần <em>Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo</em>.
+          </p>
+
+          <div class="hero-meta hero-stagger" style="--stagger: 5">
+            <span class="meta-chip">
+              <span class="chip-icon" aria-hidden="true">🎓</span>
+              MSSV 26100537
+            </span>
+            <span class="meta-chip">
+              <span class="chip-icon" aria-hidden="true">🌸</span>
+              LỚP VNU1001
+            </span>
+            <span class="meta-chip">
+              <span class="chip-icon" aria-hidden="true">💌</span>
+              26100537@vnu.edu.vn
+            </span>
+          </div>
+
+          <div class="hero-cta hero-stagger" style="--stagger: 6">
+            <a href="#du-an" class="btn btn-primary">
+              <span>Xem bộ sưu tập dự án</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+            </a>
+            <a href="#lien-he" class="btn btn-soft">
+              <span>Liên hệ &amp; Lời kết</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual hero-stagger" style="--stagger: 4">
+          <div class="portrait-stage">
+            <div class="portrait-halo halo-a" aria-hidden="true"></div>
+            <div class="portrait-halo halo-b" aria-hidden="true"></div>
+
+            <!-- Washi tape ribbon detail -->
+            <span class="washi-tape" aria-hidden="true"></span>
+
+            <figure class="portrait-card">
+              <div class="portrait-img-wrap">
+                <img src="./Nguyễn Hương Quyên — Hồ sơ học tập · VNU-UMP_files/avatar.jpg" alt="Ảnh chân dung Nguyễn Hương Quyên" width="850" height="849" loading="eager">
+              </div>
+              <figcaption class="portrait-caption">
+                <span>Hồ sơ học tập — Dược học, VNU-UMP · Ấn phẩm 2026</span>
+              </figcaption>
+            </figure>
+
+            <div class="floating-sticker sticker-top" aria-hidden="true">
+              <span class="sticker-dot"></span>
+              <span>Ngành Dược học · VNU-UMP</span>
+            </div>
+
+            <div class="floating-sticker sticker-bottom" aria-hidden="true">
+              <span>✦ 6 Bài thực hành · Mức 4 Rubric</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dreamy Pastel Marquee Ribbon -->
+      <div class="marquee-band" aria-hidden="true">
+        <div class="marquee-track">
+          <span>NGUYỄN HƯƠNG QUYÊN</span><i class="m-sep">✿</i>
+          <span>DƯỢC HỌC · VNU-UMP</span><i class="m-sep">✦</i>
+          <span>LỚP VNU1001</span><i class="m-sep">♡</i>
+          <span>HỒ SƠ HỌC TẬP 2026</span><i class="m-sep">✿</i>
+          <span>CÔNG NGHỆ SỐ &amp; TRÍ TUỆ NHÂN TẠO</span><i class="m-sep">✦</i>
+          <span>PORTFOLIO</span><i class="m-sep">♡</i>
+          <span>NGUYỄN HƯƠNG QUYÊN</span><i class="m-sep">✿</i>
+          <span>DƯỢC HỌC · VNU-UMP</span><i class="m-sep">✦</i>
+          <span>LỚP VNU1001</span><i class="m-sep">♡</i>
+          <span>HỒ SƠ HỌC TẬP 2026</span><i class="m-sep">✿</i>
+          <span>CÔNG NGHỆ SỐ &amp; TRÍ TUỆ NHÂN TẠO</span><i class="m-sep">✦</i>
+          <span>PORTFOLIO</span><i class="m-sep">♡</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 1: ABOUT ME -->
+    <section class="section is-current-page" id="ve-ban-than" data-page-section="1" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-eyebrow">01 / ABOUT ME</div>
+          <h2 class="section-title" id="about-heading">1. Trang Giới thiệu</h2>
+          <p class="section-lead">Ba mảnh ghép giới thiệu bản thân, định hướng học tập ngành Dược học và mục tiêu xây dựng hồ sơ học tập này.</p>
+        </div>
+
+        <div class="about-grid">
+          <article class="dream-card about-card reveal" style="--delay: 0ms">
+            <div class="card-top-row">
+              <span class="card-num">01</span>
+              <span class="card-tag">Bản thân</span>
+            </div>
+            <h3>Giới thiệu ngắn gọn về bản thân</h3>
+            <p>Xin chào thầy, cô và những người bạn đang dừng chân tại ấn phẩm hồ sơ học tập này. Mình là Nguyễn Hương Quyên, mã sinh viên 26100537, hiện đang theo học Ngành Dược học tại Trường Đại học Y Dược – Đại học Quốc gia Hà Nội (VNU-UMP), lớp học phần VNU1001 — môn Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo.</p>
+            <p>Theo học một ngành gắn liền với sức khỏe con người, mình sớm rèn cho bản thân tác phong cẩn trọng, chính xác và giàu tinh thần nhân văn. Với mình, sự tỉ mỉ không chỉ nằm ở những con số liều lượng hay công thức hóa dược, mà còn thể hiện trong cách sắp xếp tài liệu học tập gọn gàng và lắng nghe thấu đáo. Ngoài giờ học trên giảng đường Y Dược, mình thích đọc sách về y học thường thức, pha một tách trà ấm vào buổi sáng sớm, ghi chép sổ tay học tập tối giản và tìm hiểu các công cụ số hỗ trợ việc học chuyên ngành.</p>
+          </article>
+
+          <article class="dream-card about-card reveal" style="--delay: 110ms">
+            <div class="card-top-row">
+              <span class="card-num">02</span>
+              <span class="card-tag tag-mint">Định hướng</span>
+            </div>
+            <h3>Mục tiêu học tập &amp; định hướng phát triển</h3>
+            <p>Trong suốt chặng đường đại học tại VNU-UMP, mục tiêu cốt lõi của mình là xây dựng nền tảng vững chắc về hóa dược, dược lý học, bào chế và thực hành dược lâm sàng. Mình mong muốn hiểu sâu bản chất khoa học của từng nhóm thuốc để tương lai có thể đóng góp thiết thực vào công tác chăm sóc sức khỏe cộng đồng.</p>
+            <p>Song hành với chuyên môn y dược, mình chủ động làm chủ công nghệ số và Trí tuệ nhân tạo (AI) một cách có kiểm soát và có trách nhiệm. Định hướng phát triển của mình là ứng dụng thành thạo kỹ năng tra cứu y văn chuẩn xác từ các cơ sở dữ liệu quốc tế, tổ chức và bảo mật dữ liệu nghiên cứu an toàn, khai thác AI hỗ trợ hệ thống hóa tài liệu tham khảo và hợp tác nhóm trực tuyến hiệu quả.</p>
+          </article>
+
+          <article class="dream-card about-card reveal" style="--delay: 220ms">
+            <div class="card-top-row">
+              <span class="card-num">03</span>
+              <span class="card-tag">Portfolio</span>
+            </div>
+            <h3>Mục tiêu của Portfolio này</h3>
+            <p>Hồ sơ học tập này được mình thiết kế theo tinh thần tối giản, sạch sẽ của một ấn phẩm tạp chí để lưu giữ trọn vẹn chặng đường học phần Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo. Trước hết, đây là không gian giúp mình thể hiện các kỹ năng số đã học — từ tổ chức tệp tin khoa học, khai thác và thẩm định thông tin học thuật, kỹ thuật viết Prompt AI, hợp tác trực tuyến cho đến sáng tạo nội dung số và thực hành liêm chính học thuật.</p>
+            <p>Đồng thời, Portfolio còn đóng vai trò là thư viện cá nhân giúp lưu trữ sản phẩm cá nhân một cách khoa học để dễ dàng truy cập và chia sẻ. Toàn bộ 6 bài tập tuần cùng phần phân tích mục tiêu, quá trình thực hiện đều được tổng hợp có hệ thống tại đây, phục vụ thuận tiện cho việc ôn tập sau này và trở thành công cụ tin cậy để giới thiệu năng lực bản thân trong tương lai.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: CAPABILITIES INDEX -->
+    <section class="section section-tinted is-current-page" id="ky-nang" data-page-section="1" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-eyebrow">02 / CAPABILITIES INDEX</div>
+          <h2 class="section-title" id="skills-heading">Danh mục Kỹ năng</h2>
+          <p class="section-lead">Sáu năng lực số cốt lõi được rèn luyện xuyên suốt học phần, trình bày theo cấu trúc mục lục tạp chí.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="dream-card skill-card reveal" style="--delay: 0ms">
+            <div class="skill-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"></path></svg>
+              </div>
+              <span class="skill-badge">01 · Bài 1</span>
+            </div>
+            <h3>Quản trị tệp tin &amp; Cấu trúc dữ liệu</h3>
+            <p>Thiết kế cây thư mục phân tầng logic theo năm học, học kỳ và môn học Dược; chuẩn hóa quy tắc đặt tên tệp đồng nhất giúp tra cứu tài liệu chuyên ngành, giáo trình và bài tập tức thì (Bài 1).</p>
+          </article>
+
+          <article class="dream-card skill-card reveal" style="--delay: 70ms">
+            <div class="skill-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path><path d="M11 8v6"></path><path d="M8 11h6"></path></svg>
+              </div>
+              <span class="skill-badge">02 · Bài 2</span>
+            </div>
+            <h3>Tra cứu &amp; Thẩm định thông tin học thuật</h3>
+            <p>Vận dụng thành thạo hơn 4 toán tử tìm kiếm nâng cao (<code>site:</code>, <code>filetype:</code>, <code>intitle:</code>, <code>"..."</code>, <code>-</code>) để lọc thẳng tới nguồn y văn, hướng dẫn chuyên môn chính thống và đánh giá độ tin cậy nguồn tin khách quan (Bài 2).</p>
+          </article>
+
+          <article class="dream-card skill-card reveal" style="--delay: 140ms">
+            <div class="skill-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"></path></svg>
+              </div>
+              <span class="skill-badge">03 · Bài 3</span>
+            </div>
+            <h3>Kỹ thuật Prompt Engineering</h3>
+            <p>Xây dựng câu lệnh rõ Vai trò – Bối cảnh – Nhiệm vụ – Ràng buộc – Định dạng đầu ra; biết đối chiếu đầu ra nhiều vòng, hiểu cơ chế vận hành của AI và luôn kiểm chứng chéo với tài liệu gốc (Bài 3).</p>
+          </article>
+
+          <article class="dream-card skill-card reveal" style="--delay: 210ms">
+            <div class="skill-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+              </div>
+              <span class="skill-badge">04 · Bài 4</span>
+            </div>
+            <h3>Giao tiếp &amp; Hợp tác nhóm trực tuyến</h3>
+            <p>Tổ chức không gian làm việc nhóm số khoa học với bảng quản lý tiến độ, phân công nhiệm vụ rõ hạn chót, phân quyền kho tài liệu dùng chung và theo dõi lịch sử chỉnh sửa minh bạch (Bài 4).</p>
+          </article>
+
+          <article class="dream-card skill-card reveal" style="--delay: 280ms">
+            <div class="skill-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"></circle><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"></circle><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"></circle><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"></circle><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2Z"></path></svg>
+              </div>
+              <span class="skill-badge">05 · Bài 5</span>
+            </div>
+            <h3>Sáng tạo nội dung số kết hợp AI</h3>
+            <p>Phối hợp giữa kiến thức khoa học sức khỏe với công cụ AI tạo sinh và thiết kế số để biên tập học liệu trực quan, hài hòa về bố cục và chính xác về thông điệp (Bài 5).</p>
+          </article>
+
+          <article class="dream-card skill-card reveal" style="--delay: 350ms">
+            <div class="skill-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="m9 12 2 2 4-4"></path></svg>
+              </div>
+              <span class="skill-badge">06 · Bài 6</span>
+            </div>
+            <h3>An toàn số &amp; Liêm chính học thuật</h3>
+            <p>Thực hành nghiêm túc bộ nguyên tắc cá nhân dùng AI có trách nhiệm, bảo mật dữ liệu riêng tư, tôn trọng bản quyền khoa học và phòng tránh tuyệt đối đạo văn AI (Bài 6).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: PROJECTS / CASE STUDIES -->
+    <section class="section" id="du-an" data-page-section="2" data-page-label="Trang 2 · Dự án" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-head reveal is-visible">
+          <div class="section-eyebrow">03 / CASE STUDIES</div>
+          <h2 class="section-title" id="projects-heading">2. Trang Dự án (Bài 1 – Bài 6)</h2>
+          <p class="section-lead">Sáu bài tập tuần chuẩn Mức 4 Rubric trình bày theo bố cục Lookbook 2 cột. Nhấn vào từng thẻ để xem trước PDF trực tiếp hoặc tải về máy.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 01 -->
+          <article class="dream-card project-card reveal is-visible" style="--delay: 0ms"
+            data-goal="Hình thành tư duy tổ chức tệp tin và thư mục khoa học ngay từ nền tảng vận hành máy tính và thiết bị ngoại vi (Bài tập 1 của mục 1.4: Thao tác cơ bản với tệp tin và thư mục). Mục tiêu cụ thể là thiết kế cây thư mục phân tầng logic theo năm học – học kỳ – học phần và chuẩn hóa quy tắc đặt tên tệp đồng nhất để lưu trữ giáo trình Dược học, tài liệu thực hành phòng thí nghiệm và bài tập ngăn nắp, tra cứu tức thì."
+            data-summary="Mình phân loại toàn bộ nhóm học liệu phát sinh tại Trường Đại học Y Dược – ĐHQGHN (Giáo trình, Bài giảng, Tài liệu thực tập, Bài tập tuần, Y văn tham khảo và Ôn thi) rồi quy hoạch thành hệ thống cây thư mục đa cấp mạch lạc, cân bằng độ sâu để mở nhanh chỉ sau vài thao tác. Tiếp theo, mình áp dụng quy ước đặt tên tệp sáng tạo nhưng chuẩn mực theo cấu trúc [MãBài]-[Tuần]-[MSSV]-[HọTênPascal] không dấu, không khoảng trắng thừa nhằm tương thích ổn định trên mọi hệ điều hành và đám mây. Toàn bộ thao tác tạo, di chuyển, sao chép và kiểm tra cấu trúc thư mục đều được ghi lại bằng ảnh chụp màn hình sắc nét kèm phân tích sâu sắc về lợi ích tổ chức dữ liệu."
+            data-deliverable="Báo cáo thực hành hoàn chỉnh trình bày sơ đồ cây thư mục học tập cá nhân, bảng quy tắc đặt tên tệp chuẩn hóa, bộ ảnh minh họa trực quan và phần đánh giá hiệu quả quản trị dữ liệu.">
+            <button type="button" class="project-cover cover-1" data-preview-idx="0" aria-label="Xem trước Bài 1: Máy tính và các thiết bị ngoại vi">
+              <div class="cover-badges">
+                <span class="cover-pill">Bài 01</span>
+                <span class="cover-week">Tuần 1–2</span>
+              </div>
+              <div class="cover-art" aria-hidden="true">
+                <svg viewBox="0 0 260 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="52" cy="40" r="34" fill="var(--secondary)" opacity="0.5"></circle>
+                  <circle cx="212" cy="112" r="40" fill="var(--pink)" opacity="0.32"></circle>
+                  <rect x="64" y="34" width="132" height="84" rx="18" fill="rgba(255,255,255,0.88)" stroke="var(--pink)" stroke-width="2"></rect>
+                  <path d="M64 56 H196" stroke="var(--blush)" stroke-width="2"></path>
+                  <circle cx="80" cy="45" r="3.5" fill="var(--accent)"></circle>
+                  <circle cx="92" cy="45" r="3.5" fill="var(--pink)"></circle>
+                  <circle cx="104" cy="45" r="3.5" fill="var(--secondary)"></circle>
+                  <rect x="82" y="68" width="44" height="12" rx="6" fill="var(--blush)"></rect>
+                  <rect x="96" y="86" width="66" height="10" rx="5" fill="var(--pink)" opacity="0.55"></rect>
+                  <rect x="110" y="101" width="52" height="8" rx="4" fill="var(--secondary)" opacity="0.8"></rect>
+                  <path d="M214 34 L217 42 L225 45 L217 48 L214 56 L211 48 L203 45 L211 42 Z" fill="var(--accent)"></path>
+                </svg>
+              </div>
+              <span class="cover-hint">Nhấn để xem trước PDF ✦</span>
+            </button>
+            <div class="project-body">
+              <div class="project-code">BT1-T1,2-26100537-NguyenHuongQuyen</div>
+              <h3>01 — Máy tính và các thiết bị ngoại vi</h3>
+              <p>Bài tập 1 (mục 1.4): Cấu trúc cây thư mục học tập khoa học, quy tắc đặt tên tệp nhất quán và ảnh minh họa tư duy tổ chức dữ liệu.</p>
+              <details class="project-extra-text">
+                <summary>Xem chi tiết Mục tiêu · Quá trình · Sản phẩm</summary>
+                <h4>Mục tiêu bài tập</h4>
+                <p>Hình thành tư duy tổ chức tệp tin và thư mục khoa học ngay từ nền tảng vận hành máy tính và thiết bị ngoại vi (Bài tập 1 của mục 1.4: Thao tác cơ bản với tệp tin và thư mục). Mục tiêu cụ thể là thiết kế cây thư mục phân tầng logic theo năm học – học kỳ – học phần và chuẩn hóa quy tắc đặt tên tệp đồng nhất để lưu trữ giáo trình Dược học, tài liệu thực hành phòng thí nghiệm và bài tập ngăn nắp, tra cứu tức thì.</p>
+                <h4>Tóm tắt quá trình thực hiện (Chuẩn Mức 4 Rubric)</h4>
+                <p>Mình phân loại toàn bộ nhóm học liệu phát sinh tại Trường Đại học Y Dược – ĐHQGHN (Giáo trình, Bài giảng, Tài liệu thực tập, Bài tập tuần, Y văn tham khảo và Ôn thi) rồi quy hoạch thành hệ thống cây thư mục đa cấp mạch lạc, cân bằng độ sâu để mở nhanh chỉ sau vài thao tác. Tiếp theo, mình áp dụng quy ước đặt tên tệp sáng tạo nhưng chuẩn mực theo cấu trúc [MãBài]-[Tuần]-[MSSV]-[HọTênPascal] không dấu, không khoảng trắng thừa nhằm tương thích ổn định trên mọi hệ điều hành và đám mây. Toàn bộ thao tác tạo, di chuyển, sao chép và kiểm tra cấu trúc thư mục đều được ghi lại bằng ảnh chụp màn hình sắc nét kèm phân tích sâu sắc về lợi ích tổ chức dữ liệu.</p>
+                <h4>Sản phẩm cuối cùng đính kèm</h4>
+                <p>Báo cáo thực hành hoàn chỉnh trình bày sơ đồ cây thư mục học tập cá nhân, bảng quy tắc đặt tên tệp chuẩn hóa, bộ ảnh minh họa trực quan và phần đánh giá hiệu quả quản trị dữ liệu.</p>
+              </details>
+              <div class="project-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-preview-idx="0">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                  Xem trước
+                </button>
+                <a class="btn btn-soft btn-sm" href="https://nguyenhuongquyen.web.app/files/BT1-T1%2C2-26100537-nguyenhuongquyen.pdf" download="BT1-T1,2-26100537-nguyenhuongquyen.pdf">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>
+                  Tải về
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 02 -->
+          <article class="dream-card project-card project-offset reveal is-visible" style="--delay: 90ms"
+            data-goal="Nâng cao năng lực tra cứu chính xác và đánh giá khách quan độ tin cậy của thông tin học thuật trong môi trường dữ liệu mở (Bài tập 2 của mục 2.4: Tìm kiếm và đánh giá thông tin học thuật). Với sinh viên ngành Dược học, khả năng lọc đúng nguồn y văn, hướng dẫn chuyên môn và tài liệu khoa học chuẩn xác đóng vai trò đặc biệt quan trọng."
+            data-summary="Mình lựa chọn chủ đề tra cứu học thuật phù hợp và xây dựng chuỗi truy vấn nhiều tầng kết hợp linh hoạt hơn 4 toán tử nâng cao: site: (khoanh vùng tên miền cơ quan y tế, đại học và viện nghiên cứu uy tín như .gov.vn, .edu.vn, .gov), filetype:pdf (lọc trực tiếp hướng dẫn chuyên môn, giáo trình và bài báo khoa học gốc), intitle: (bắt chính xác cụm từ trọng tâm trong tiêu đề), dấu ngoặc kép &quot;...&quot; (truy vấn nguyên văn thuật ngữ) và dấu trừ - (loại trừ nguồn tin nhiễu hoặc trang thương mại). Mỗi truy vấn đều đi kèm ảnh chụp minh chứng kết quả rõ ràng; tiếp đó mình lập bảng phân tích sâu sắc độ tin cậy nguồn tin theo 5 tiêu chí: tác giả/cơ quan ban hành, tính cập nhật, bằng chứng khoa học, tính khách quan và giá trị học thuật."
+            data-deliverable="Tài liệu tổng hợp chiến lược tìm kiếm nâng cao kèm ảnh chụp minh chứng từng toán tử, danh mục nguồn học thuật chất lượng và bảng thẩm định độ tin cậy nguồn tin chặt chẽ.">
+            <button type="button" class="project-cover cover-2" data-preview-idx="1" aria-label="Xem trước Bài 2: Khai thác dữ liệu và thông tin">
+              <div class="cover-badges">
+                <span class="cover-pill">Bài 02</span>
+                <span class="cover-week">Tuần 3–4</span>
+              </div>
+              <div class="cover-art" aria-hidden="true">
+                <svg viewBox="0 0 260 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="195" cy="42" r="36" fill="var(--pink)" opacity="0.34"></circle>
+                  <circle cx="58" cy="112" r="32" fill="var(--secondary)" opacity="0.52"></circle>
+                  <rect x="52" y="42" width="124" height="72" rx="16" fill="rgba(255,255,255,0.9)" stroke="var(--pink)" stroke-width="2"></rect>
+                  <rect x="68" y="60" width="60" height="8" rx="4" fill="var(--pink)" opacity="0.7"></rect>
+                  <rect x="68" y="76" width="82" height="7" rx="3.5" fill="var(--blush)"></rect>
+                  <rect x="68" y="90" width="54" height="7" rx="3.5" fill="var(--secondary)" opacity="0.8"></rect>
+                  <circle cx="164" cy="76" r="24" fill="rgba(255,248,250,0.94)" stroke="var(--accent)" stroke-width="3"></circle>
+                  <path d="M182 94 L198 110" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"></path>
+                  <path d="M40 30 L43 37 L50 40 L43 43 L40 50 L37 43 L30 40 L37 37 Z" fill="var(--accent)"></path>
+                </svg>
+              </div>
+              <span class="cover-hint">Nhấn để xem trước PDF ✦</span>
+            </button>
+            <div class="project-body">
+              <div class="project-code">BT2-T3,4-26100537-NguyenHuongQuyen</div>
+              <h3>02 — Khai thác dữ liệu và thông tin</h3>
+              <p>Bài tập 2 (mục 2.4): Tìm kiếm và đánh giá thông tin học thuật với &gt;4 toán tử nâng cao (<code>site:</code>, <code>filetype:</code>, <code>intitle:</code>, <code>"..."</code>, <code>-</code>) và bảng thẩm định.</p>
+              <details class="project-extra-text">
+                <summary>Xem chi tiết Mục tiêu · Quá trình · Sản phẩm</summary>
+                <h4>Mục tiêu bài tập</h4>
+                <p>Nâng cao năng lực tra cứu chính xác và đánh giá khách quan độ tin cậy của thông tin học thuật trong môi trường dữ liệu mở (Bài tập 2 của mục 2.4: Tìm kiếm và đánh giá thông tin học thuật). Với sinh viên ngành Dược học, khả năng lọc đúng nguồn y văn, hướng dẫn chuyên môn và tài liệu khoa học chuẩn xác đóng vai trò đặc biệt quan trọng.</p>
+                <h4>Tóm tắt quá trình thực hiện (Chuẩn Mức 4 Rubric)</h4>
+                <p>Mình lựa chọn chủ đề tra cứu học thuật phù hợp và xây dựng chuỗi truy vấn nhiều tầng kết hợp linh hoạt hơn 4 toán tử nâng cao: site: (khoanh vùng tên miền cơ quan y tế, đại học và viện nghiên cứu uy tín như .gov.vn, .edu.vn, .gov), filetype:pdf (lọc trực tiếp hướng dẫn chuyên môn, giáo trình và bài báo khoa học gốc), intitle: (bắt chính xác cụm từ trọng tâm trong tiêu đề), dấu ngoặc kép "..." (truy vấn nguyên văn thuật ngữ) và dấu trừ - (loại trừ nguồn tin nhiễu hoặc trang thương mại). Mỗi truy vấn đều đi kèm ảnh chụp minh chứng kết quả rõ ràng; tiếp đó mình lập bảng phân tích sâu sắc độ tin cậy nguồn tin theo 5 tiêu chí: tác giả/cơ quan ban hành, tính cập nhật, bằng chứng khoa học, tính khách quan và giá trị học thuật.</p>
+                <h4>Sản phẩm cuối cùng đính kèm</h4>
+                <p>Tài liệu tổng hợp chiến lược tìm kiếm nâng cao kèm ảnh chụp minh chứng từng toán tử, danh mục nguồn học thuật chất lượng và bảng thẩm định độ tin cậy nguồn tin chặt chẽ.</p>
+              </details>
+              <div class="project-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-preview-idx="1">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                  Xem trước
+                </button>
+                <a class="btn btn-soft btn-sm" href="https://nguyenhuongquyen.web.app/files/BT2-T3%2C4-26100537-nguyenhuongquyen.pdf" download="BT2-T3,4-26100537-nguyenhuongquyen.pdf">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>
+                  Tải về
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 03 -->
+          <article class="dream-card project-card reveal is-visible" style="--delay: 0ms"
+            data-goal="Hiểu rõ cơ chế vận hành cốt lõi của Trí tuệ nhân tạo tạo sinh và làm chủ kỹ thuật thiết kế câu lệnh phục vụ hiệu quả cho các tác vụ học tập (Bài tập 2 của mục 3.4: Viết Prompt hiệu quả cho các tác vụ học tập). Mục tiêu là định hướng đầu ra của AI chính xác, có cấu trúc rõ ràng và dễ dàng kiểm chứng lại với giáo trình gốc."
+            data-summary="Mình thực nghiệm trên các tác vụ học tập thiết thực như tóm tắt cơ chế dược lý, xây dựng bảng hệ thống hóa kiến thức và lập kế hoạch ôn tập. Với mỗi tác vụ, mình thử trước bằng Prompt ban đầu còn chung chung để ghi nhận các hạn chế trong câu trả lời của AI (thiếu chiều sâu, thiếu điều kiện chuyên môn hoặc sai định dạng); sau đó áp dụng thành thạo Prompt Engineering bổ sung đầy đủ Vai trò (Role), Bối cảnh (Context), Nhiệm vụ cụ thể (Task), Ràng buộc (Constraints) và Định dạng đầu ra (Output Format). Mình trình bày bảng so sánh trực diện giữa hai phiên bản Prompt kèm đầu ra thực tế, đồng thời phân tích sâu cơ chế xử lý ngữ cảnh – dự đoán token của AI để lý giải sự cải thiện rõ rệt về chất lượng."
+            data-deliverable="Báo cáo thực hành Prompt Engineering gồm bảng đối chiếu Prompt ban đầu – Prompt cải tiến, minh chứng kết quả đầu ra và bài phân tích sâu sắc về cơ chế hoạt động của AI.">
+            <button type="button" class="project-cover cover-3" data-preview-idx="2" aria-label="Xem trước Bài 3: Tổng quan về trí tuệ nhân tạo">
+              <div class="cover-badges">
+                <span class="cover-pill">Bài 03</span>
+                <span class="cover-week">Tuần 5–6</span>
+              </div>
+              <div class="cover-art" aria-hidden="true">
+                <svg viewBox="0 0 260 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="130" cy="75" r="50" fill="var(--secondary)" opacity="0.42"></circle>
+                  <circle cx="130" cy="75" r="34" fill="rgba(255,255,255,0.88)" stroke="var(--accent)" stroke-width="1.8" stroke-dasharray="4 4"></circle>
+                  <path d="M130 34 L138 66 L170 75 L138 84 L130 116 L122 84 L90 75 L122 66 Z" fill="var(--accent)" opacity="0.88"></path>
+                  <path d="M74 42 L78 52 L88 56 L78 60 L74 70 L70 60 L60 56 L70 52 Z" fill="var(--pink)"></path>
+                  <path d="M190 88 L194 96 L202 100 L194 104 L190 112 L186 104 L178 100 L186 96 Z" fill="var(--pink)"></path>
+                  <circle cx="192" cy="46" r="6" fill="rgba(255,255,255,0.9)" stroke="var(--accent)" stroke-width="1.5"></circle>
+                  <circle cx="68" cy="108" r="5" fill="rgba(255,255,255,0.9)" stroke="var(--pink)" stroke-width="1.5"></circle>
+                </svg>
+              </div>
+              <span class="cover-hint">Nhấn để xem trước PDF ✦</span>
+            </button>
+            <div class="project-body">
+              <div class="project-code">BT3-T5,6-26100537-NguyenHuongQuyen</div>
+              <h3>03 — Tổng quan về trí tuệ nhân tạo</h3>
+              <p>Bài tập 2 (mục 3.4): Áp dụng Prompt Engineering, bảng so sánh Prompt ban đầu vs cải tiến cùng đầu ra và phân tích cơ chế AI.</p>
+              <details class="project-extra-text">
+                <summary>Xem chi tiết Mục tiêu · Quá trình · Sản phẩm</summary>
+                <h4>Mục tiêu bài tập</h4>
+                <p>Hiểu rõ cơ chế vận hành cốt lõi của Trí tuệ nhân tạo tạo sinh và làm chủ kỹ thuật thiết kế câu lệnh phục vụ hiệu quả cho các tác vụ học tập (Bài tập 2 của mục 3.4: Viết Prompt hiệu quả cho các tác vụ học tập). Mục tiêu là định hướng đầu ra của AI chính xác, có cấu trúc rõ ràng và dễ dàng kiểm chứng lại với giáo trình gốc.</p>
+                <h4>Tóm tắt quá trình thực hiện (Chuẩn Mức 4 Rubric)</h4>
+                <p>Mình thực nghiệm trên các tác vụ học tập thiết thực như tóm tắt cơ chế dược lý, xây dựng bảng hệ thống hóa kiến thức và lập kế hoạch ôn tập. Với mỗi tác vụ, mình thử trước bằng Prompt ban đầu còn chung chung để ghi nhận các hạn chế trong câu trả lời của AI (thiếu chiều sâu, thiếu điều kiện chuyên môn hoặc sai định dạng); sau đó áp dụng thành thạo Prompt Engineering bổ sung đầy đủ Vai trò (Role), Bối cảnh (Context), Nhiệm vụ cụ thể (Task), Ràng buộc (Constraints) và Định dạng đầu ra (Output Format). Mình trình bày bảng so sánh trực diện giữa hai phiên bản Prompt kèm đầu ra thực tế, đồng thời phân tích sâu cơ chế xử lý ngữ cảnh – dự đoán token của AI để lý giải sự cải thiện rõ rệt về chất lượng.</p>
+                <h4>Sản phẩm cuối cùng đính kèm</h4>
+                <p>Báo cáo thực hành Prompt Engineering gồm bảng đối chiếu Prompt ban đầu – Prompt cải tiến, minh chứng kết quả đầu ra và bài phân tích sâu sắc về cơ chế hoạt động của AI.</p>
+              </details>
+              <div class="project-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-preview-idx="2">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                  Xem trước
+                </button>
+                <a class="btn btn-soft btn-sm" href="https://nguyenhuongquyen.web.app/files/BT3-T5%2C6-26100537-nguyenhuongquyen.pdf" download="BT3-T5,6-26100537-nguyenhuongquyen.pdf">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>
+                  Tải về
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 04 -->
+          <article class="dream-card project-card project-offset reveal is-visible" style="--delay: 90ms"
+            data-goal="Phát triển kỹ năng giao tiếp, tổ chức và điều phối dự án nhóm hiệu quả trên các nền tảng cộng tác trực tuyến (Bài tập 3 của mục 4.4: Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm). Mục tiêu là tạo sự minh bạch trong phân công, kiểm soát sát tiến độ và hạn chế chồng chéo công việc."
+            data-summary="Mình cùng các thành viên thiết lập một không gian quản trị dự án trực tuyến tích hợp đồng bộ nhiều tính năng nâng cao: bảng Kanban phân cột trạng thái công việc (Cần làm – Đang thực hiện – Chờ góp ý – Hoàn thành), gán người phụ trách cụ thể, thiết lập hạn chót (deadline), checklist tiêu chí nghiệm thu và kết nối trực tiếp tới kho tài liệu dùng chung phân quyền chỉnh sửa/nhận xét rõ ràng. Mình lưu giữ đầy đủ ảnh minh chứng quá trình thảo luận, bình luận và cập nhật tiến độ thực tế, kèm bài phân tích chi tiết cách tối ưu hóa quy trình phối hợp nhóm."
+            data-deliverable="Hồ sơ minh chứng dự án hợp tác trực tuyến gồm ảnh chụp bảng quản lý công việc – tiến độ, bảng phân công trách nhiệm và bài phân tích giải pháp tối ưu hóa làm việc nhóm.">
+            <button type="button" class="project-cover cover-4" data-preview-idx="3" aria-label="Xem trước Bài 4: Giao tiếp và hợp tác trong môi trường số">
+              <div class="cover-badges">
+                <span class="cover-pill">Bài 04</span>
+                <span class="cover-week">Tuần 7–8</span>
+              </div>
+              <div class="cover-art" aria-hidden="true">
+                <svg viewBox="0 0 260 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M84 78 C110 50, 150 50, 176 78" stroke="var(--accent)" stroke-width="2" stroke-dasharray="4 4"></path>
+                  <path d="M84 78 C110 106, 150 106, 176 78" stroke="var(--pink)" stroke-width="2"></path>
+                  <circle cx="84" cy="78" r="22" fill="rgba(255,255,255,0.92)" stroke="var(--pink)" stroke-width="2"></circle>
+                  <circle cx="176" cy="78" r="22" fill="rgba(255,255,255,0.92)" stroke="var(--accent)" stroke-width="2"></circle>
+                  <circle cx="130" cy="48" r="16" fill="var(--blush)" stroke="var(--accent)" stroke-width="1.8"></circle>
+                  <circle cx="130" cy="108" r="14" fill="var(--secondary)" stroke="var(--pink)" stroke-width="1.8"></circle>
+                  <path d="M130 43 C132 40, 136 41, 136 45 C136 49, 130 52, 130 52 C130 52, 124 49, 124 45 C124 41, 128 40, 130 43 Z" fill="var(--accent)"></path>
+                  <circle cx="84" cy="74" r="6" fill="var(--pink)"></circle>
+                  <path d="M74 88 C76 82, 92 82, 94 88" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"></path>
+                  <circle cx="176" cy="74" r="6" fill="var(--accent)"></circle>
+                  <path d="M166 88 C168 82, 184 82, 186 88" stroke="var(--pink)" stroke-width="2" stroke-linecap="round"></path>
+                </svg>
+              </div>
+              <span class="cover-hint">Nhấn để xem trước PDF ✦</span>
+            </button>
+            <div class="project-body">
+              <div class="project-code">BT4-T7,8-26100537-NguyenHuongQuyen</div>
+              <h3>04 — Giao tiếp và hợp tác trong môi trường số</h3>
+              <p>Bài tập 3 (mục 4.4): Minh chứng tích hợp công cụ hợp tác trực tuyến nâng cao, phân công nhiệm vụ, theo dõi tiến độ và tối ưu quy trình nhóm.</p>
+              <details class="project-extra-text">
+                <summary>Xem chi tiết Mục tiêu · Quá trình · Sản phẩm</summary>
+                <h4>Mục tiêu bài tập</h4>
+                <p>Phát triển kỹ năng giao tiếp, tổ chức và điều phối dự án nhóm hiệu quả trên các nền tảng cộng tác trực tuyến (Bài tập 3 của mục 4.4: Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm). Mục tiêu là tạo sự minh bạch trong phân công, kiểm soát sát tiến độ và hạn chế chồng chéo công việc.</p>
+                <h4>Tóm tắt quá trình thực hiện (Chuẩn Mức 4 Rubric)</h4>
+                <p>Mình cùng các thành viên thiết lập một không gian quản trị dự án trực tuyến tích hợp đồng bộ nhiều tính năng nâng cao: bảng Kanban phân cột trạng thái công việc (Cần làm – Đang thực hiện – Chờ góp ý – Hoàn thành), gán người phụ trách cụ thể, thiết lập hạn chót (deadline), checklist tiêu chí nghiệm thu và kết nối trực tiếp tới kho tài liệu dùng chung phân quyền chỉnh sửa/nhận xét rõ ràng. Mình lưu giữ đầy đủ ảnh minh chứng quá trình thảo luận, bình luận và cập nhật tiến độ thực tế, kèm bài phân tích chi tiết cách tối ưu hóa quy trình phối hợp nhóm.</p>
+                <h4>Sản phẩm cuối cùng đính kèm</h4>
+                <p>Hồ sơ minh chứng dự án hợp tác trực tuyến gồm ảnh chụp bảng quản lý công việc – tiến độ, bảng phân công trách nhiệm và bài phân tích giải pháp tối ưu hóa làm việc nhóm.</p>
+              </details>
+              <div class="project-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-preview-idx="3">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                  Xem trước
+                </button>
+                <a class="btn btn-soft btn-sm" href="https://nguyenhuongquyen.web.app/files/BT4-T7%2C8-26100537-nguyenhuongquyen.pdf" download="BT4-T7,8-26100537-nguyenhuongquyen.pdf">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>
+                  Tải về
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 05 -->
+          <article class="dream-card project-card reveal is-visible" style="--delay: 0ms"
+            data-goal="Nâng cao năng lực lên ý tưởng, thiết kế và biên tập sản phẩm nội dung số giàu tính thẩm mỹ, thông điệp mạch lạc với sự hỗ trợ hợp lý của AI tạo sinh (Bài tập 2 của mục 5.4: Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung). Trọng tâm là giữ vai trò chủ động định hướng và biên tập của con người."
+            data-summary="Quy trình sản xuất được mình triển khai bài bản qua 4 bước: (1) Xác định đối tượng người xem, thông điệp trọng tâm và bố cục nội dung; (2) Sử dụng AI tạo sinh gợi mở dàn ý, biên tập câu chữ cô đọng và đề xuất phong cách thị giác hài hòa; (3) Thiết kế và tinh chỉnh hoàn thiện trên công cụ số về bảng màu, kiểu chữ, khoảng trắng và tính trực quan; (4) Tự rà soát lỗi chính tả, kiểm tra độ chính xác thông tin và đánh giá trải nghiệm người xem trước khi hoàn thiện. Mình ghi chép minh bạch các công cụ AI đã sử dụng cùng những phần chỉnh sửa thủ công để khẳng định dấu ấn sáng tạo cá nhân."
+            data-deliverable="Sản phẩm nội dung số hoàn thiện, trình bày chuyên nghiệp kèm tài liệu thuyết minh chi tiết quy trình sản xuất và các công cụ AI tạo sinh đã tận dụng.">
+            <button type="button" class="project-cover cover-5" data-preview-idx="4" aria-label="Xem trước Bài 5: Sáng tạo nội dung số">
+              <div class="cover-badges">
+                <span class="cover-pill">Bài 05</span>
+                <span class="cover-week">Tuần 9–10</span>
+              </div>
+              <div class="cover-art" aria-hidden="true">
+                <svg viewBox="0 0 260 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="64" y="34" width="132" height="84" rx="22" fill="rgba(255,255,255,0.9)" stroke="var(--pink)" stroke-width="2"></rect>
+                  <circle cx="104" cy="70" r="18" fill="var(--pink)" opacity="0.65"></circle>
+                  <circle cx="130" cy="76" r="20" fill="var(--secondary)" opacity="0.72"></circle>
+                  <circle cx="156" cy="68" r="16" fill="var(--accent)" opacity="0.45"></circle>
+                  <path d="M84 98 C108 86, 152 108, 178 90" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round"></path>
+                  <path d="M206 36 L210 45 L219 49 L210 53 L206 62 L202 53 L193 49 L202 45 Z" fill="var(--accent)"></path>
+                  <circle cx="54" cy="96" r="9" fill="var(--blush)" stroke="var(--pink)" stroke-width="1.5"></circle>
+                </svg>
+              </div>
+              <span class="cover-hint">Nhấn để xem trước PDF ✦</span>
+            </button>
+            <div class="project-body">
+              <div class="project-code">BT5-T9,10-26100537-NguyenHuongQuyen</div>
+              <h3>05 — Sáng tạo nội dung số</h3>
+              <p>Bài tập 2 (mục 5.4): Ứng dụng AI tạo sinh hỗ trợ sản xuất sản phẩm nội dung số hoàn thiện, chuyên nghiệp và mô tả chi tiết quy trình.</p>
+              <details class="project-extra-text">
+                <summary>Xem chi tiết Mục tiêu · Quá trình · Sản phẩm</summary>
+                <h4>Mục tiêu bài tập</h4>
+                <p>Nâng cao năng lực lên ý tưởng, thiết kế và biên tập sản phẩm nội dung số giàu tính thẩm mỹ, thông điệp mạch lạc với sự hỗ trợ hợp lý của AI tạo sinh (Bài tập 2 của mục 5.4: Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung). Trọng tâm là giữ vai trò chủ động định hướng và biên tập của con người.</p>
+                <h4>Tóm tắt quá trình thực hiện (Chuẩn Mức 4 Rubric)</h4>
+                <p>Quy trình sản xuất được mình triển khai bài bản qua 4 bước: (1) Xác định đối tượng người xem, thông điệp trọng tâm và bố cục nội dung; (2) Sử dụng AI tạo sinh gợi mở dàn ý, biên tập câu chữ cô đọng và đề xuất phong cách thị giác hài hòa; (3) Thiết kế và tinh chỉnh hoàn thiện trên công cụ số về bảng màu, kiểu chữ, khoảng trắng và tính trực quan; (4) Tự rà soát lỗi chính tả, kiểm tra độ chính xác thông tin và đánh giá trải nghiệm người xem trước khi hoàn thiện. Mình ghi chép minh bạch các công cụ AI đã sử dụng cùng những phần chỉnh sửa thủ công để khẳng định dấu ấn sáng tạo cá nhân.</p>
+                <h4>Sản phẩm cuối cùng đính kèm</h4>
+                <p>Sản phẩm nội dung số hoàn thiện, trình bày chuyên nghiệp kèm tài liệu thuyết minh chi tiết quy trình sản xuất và các công cụ AI tạo sinh đã tận dụng.</p>
+              </details>
+              <div class="project-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-preview-idx="4">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                  Xem trước
+                </button>
+                <a class="btn btn-soft btn-sm" href="https://nguyenhuongquyen.web.app/files/BT5-T9%2C10-26100537-nguyenhuongquyen.pdf" download="BT5-T9,10-26100537-nguyenhuongquyen.pdf">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>
+                  Tải về
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 06 -->
+          <article class="dream-card project-card project-offset reveal is-visible" style="--delay: 90ms"
+            data-goal="Xây dựng lập trường đạo đức vững vàng, ý thức bảo mật thông tin và chuẩn mực liêm chính học thuật khi ứng dụng Trí tuệ nhân tạo trong học tập và nghiên cứu (Bài tập 4 của mục 6.4: Sử dụng AI có trách nhiệm trong học tập và nghiên cứu). Trong lĩnh vực y dược, tính trung thực khoa học và kiểm chứng thông tin là nguyên tắc bất biến."
+            data-summary="Mình nghiên cứu các quy định về liêm chính học thuật đại học và phân tích những rủi ro phổ biến khi lạm dụng AI như sao chép nguyên văn, trích dẫn nguồn giả, lộ lọt thông tin cá nhân và suy giảm khả năng tư duy độc lập. Trên cơ sở đó, mình đúc kết bộ 6 nguyên tắc cá nhân cụ thể: (1) Chỉ dùng AI để gợi mở, phản biện và kiểm tra cấu trúc, không viết hộ bài gốc; (2) Luôn đối chiếu 100% kiến thức chuyên môn, số liệu và trích dẫn với giáo trình/y văn chính thống; (3) Minh bạch mức độ hỗ trợ của AI khi cần thiết; (4) Không nhập thông tin riêng tư hay dữ liệu nhạy cảm lên nền tảng công khai; (5) Tự diễn đạt toàn bộ lập luận bằng hiểu biết và văn phong riêng; (6) Chịu trách nhiệm học thuật hoàn toàn về sản phẩm mang tên mình. Kèm theo là quy trình 3 bước rà soát nhằm phòng tránh tuyệt đối đạo văn AI."
+            data-deliverable="Bài phân tích chuyên sâu gồm bộ 6 nguyên tắc cá nhân sử dụng AI có trách nhiệm, tư duy phản biện sắc bén và giải pháp cụ thể phòng tránh đạo văn AI.">
+            <button type="button" class="project-cover cover-6" data-preview-idx="5" aria-label="Xem trước Bài 6: An toàn và liêm chính học thuật trong môi trường số">
+              <div class="cover-badges">
+                <span class="cover-pill">Bài 06</span>
+                <span class="cover-week">Tuần 11–12</span>
+              </div>
+              <div class="cover-art" aria-hidden="true">
+                <svg viewBox="0 0 260 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="130" cy="75" r="48" fill="var(--pink)" opacity="0.28"></circle>
+                  <path d="M130 28 L174 44 V78 C174 103 155 119 130 127 C105 119 86 103 86 78 V44 L130 28 Z" fill="rgba(255,255,255,0.92)" stroke="var(--accent)" stroke-width="2.2"></path>
+                  <path d="M114 78 L125 89 L148 64" stroke="var(--accent)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                  <path d="M62 46 L65 53 L72 56 L65 59 L62 66 L59 59 L52 56 L59 53 Z" fill="var(--accent)"></path>
+                  <path d="M198 92 L201 98 L207 101 L201 104 L198 110 L195 104 L189 101 L195 98 Z" fill="var(--pink)"></path>
+                </svg>
+              </div>
+              <span class="cover-hint">Nhấn để xem trước PDF ✦</span>
+            </button>
+            <div class="project-body">
+              <div class="project-code">BT6-T11,12-26100537-NguyenHuongQuyen</div>
+              <h3>06 — An toàn và liêm chính học thuật trong môi trường số</h3>
+              <p>Bài tập 4 (mục 6.4): Bộ 5–7 nguyên tắc cá nhân dùng AI có trách nhiệm, tư duy phản biện cao và giải pháp cụ thể tránh đạo văn AI.</p>
+              <details class="project-extra-text">
+                <summary>Xem chi tiết Mục tiêu · Quá trình · Sản phẩm</summary>
+                <h4>Mục tiêu bài tập</h4>
+                <p>Xây dựng lập trường đạo đức vững vàng, ý thức bảo mật thông tin và chuẩn mực liêm chính học thuật khi ứng dụng Trí tuệ nhân tạo trong học tập và nghiên cứu (Bài tập 4 của mục 6.4: Sử dụng AI có trách nhiệm trong học tập và nghiên cứu). Trong lĩnh vực y dược, tính trung thực khoa học và kiểm chứng thông tin là nguyên tắc bất biến.</p>
+                <h4>Tóm tắt quá trình thực hiện (Chuẩn Mức 4 Rubric)</h4>
+                <p>Mình nghiên cứu các quy định về liêm chính học thuật đại học và phân tích những rủi ro phổ biến khi lạm dụng AI như sao chép nguyên văn, trích dẫn nguồn giả, lộ lọt thông tin cá nhân và suy giảm khả năng tư duy độc lập. Trên cơ sở đó, mình đúc kết bộ 6 nguyên tắc cá nhân cụ thể: (1) Chỉ dùng AI để gợi mở, phản biện và kiểm tra cấu trúc, không viết hộ bài gốc; (2) Luôn đối chiếu 100% kiến thức chuyên môn, số liệu và trích dẫn với giáo trình/y văn chính thống; (3) Minh bạch mức độ hỗ trợ của AI khi cần thiết; (4) Không nhập thông tin riêng tư hay dữ liệu nhạy cảm lên nền tảng công khai; (5) Tự diễn đạt toàn bộ lập luận bằng hiểu biết và văn phong riêng; (6) Chịu trách nhiệm học thuật hoàn toàn về sản phẩm mang tên mình. Kèm theo là quy trình 3 bước rà soát nhằm phòng tránh tuyệt đối đạo văn AI.</p>
+                <h4>Sản phẩm cuối cùng đính kèm</h4>
+                <p>Bài phân tích chuyên sâu gồm bộ 6 nguyên tắc cá nhân sử dụng AI có trách nhiệm, tư duy phản biện sắc bén và giải pháp cụ thể phòng tránh đạo văn AI.</p>
+              </details>
+              <div class="project-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-preview-idx="5">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                  Xem trước
+                </button>
+                <a class="btn btn-soft btn-sm" href="https://nguyenhuongquyen.web.app/files/BT6-T11%2C12-26100537-nguyenhuongquyen.pdf" download="BT6-T11,12-26100537-nguyenhuongquyen.pdf">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>
+                  Tải về
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: REFLECTION -->
+    <section class="section section-tinted" id="tong-ket" data-page-section="3" data-page-label="Trang 3 · Tổng kết" aria-labelledby="reflection-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-eyebrow">04 / REFLECTION</div>
+          <h2 class="section-title" id="reflection-heading">3. Trang Tổng kết</h2>
+          <p class="section-lead">Nhìn lại trọn vẹn trải nghiệm thực hiện hồ sơ học tập, sáu nhóm kỹ năng trọng tâm và định hướng ứng dụng vào ngành Dược học.</p>
+        </div>
+
+        <div class="reflection-stack">
+          <article class="dream-card reflection-card reveal">
+            <div class="card-top-row">
+              <span class="card-num">01</span>
+              <span class="card-tag">Trải nghiệm cá nhân</span>
+            </div>
+            <h3>Trải nghiệm và cảm nhận cá nhân về quá trình thực hiện Portfolio</h3>
+            <p>Khi bắt đầu lên ý tưởng cho ấn phẩm hồ sơ học tập này, mình cảm thấy vừa hào hứng vừa có một khoảng lặng thật đáng quý để nhìn lại trọn vẹn 12 tuần học của môn Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo. Trong suốt học kỳ, mỗi bài tập tuần giống như một chương nhỏ mình tập trung hoàn thành theo tiến độ lớp; nhưng đến khi tự tay đọc lại từng sản phẩm, đối chiếu từng bảng đánh giá nguồn tin hay bảng so sánh Prompt để xếp vào cùng một bộ sưu tập, mình mới thực sự cảm nhận rõ sự trưởng thành của bản thân.</p>
+            <p>Mình muốn mọi chi tiết — từ khoảng trắng thoáng mắt, gam màu dịu nhẹ, văn phong tự nhiên chân thật cho đến trình xem trước trực tiếp tài liệu bài tập — đều phục vụ tốt nhất cho trải nghiệm đọc của thầy, cô. Những lần tự kiểm thử kỹ lưỡng từng đường dẫn tệp và tinh chỉnh bố cục trên điện thoại đã rèn cho mình thêm sự kiên nhẫn và tác phong chỉn chu.</p>
+            <p>Điều giá trị nhất mình nhận được sau dự án này không chỉ là một hồ sơ học tập hoàn chỉnh, mà là sự tự tin khi làm chủ môi trường số. Mình đã có một phương pháp lưu trữ tri thức khoa học để tiếp tục đồng hành suốt chặng đường học ngành Dược tại VNU-UMP.</p>
+          </article>
+
+          <article class="dream-card reflection-card reveal">
+            <div class="card-top-row">
+              <span class="card-num">02</span>
+              <span class="card-tag tag-mint">6 Năng lực cốt lõi</span>
+            </div>
+            <h3>Những kiến thức và kỹ năng quan trọng nhất đã học được</h3>
+            <p>Xuyên suốt sáu bài thực hành từ Bài 1 đến Bài 6, mình đã tích lũy được một hệ thống năng lực số toàn diện, bổ trợ trực tiếp cho việc học tập và nghiên cứu:</p>
+            <ul class="reflection-list">
+              <li><strong>Tư duy tổ chức dữ liệu và quản trị tệp tin (Bài 1):</strong> Biết thiết kế cây thư mục phân tầng logic và quy tắc đặt tên tệp đồng nhất, giúp kho giáo trình Dược học và bài tập luôn ngăn nắp, tra cứu tức thì.</li>
+              <li><strong>Tìm kiếm nâng cao và thẩm định nguồn tin học thuật (Bài 2):</strong> Làm chủ hơn 4 toán tử tìm kiếm chuyên sâu (<code>site:</code>, <code>filetype:</code>, <code>intitle:</code>, <code>"..."</code>, <code>-</code>) để lọc thẳng tới nguồn y văn uy tín và đánh giá độ tin cậy thông tin khách quan.</li>
+              <li><strong>Kỹ thuật Prompt Engineering và hiểu bản chất AI (Bài 3):</strong> Hiểu rõ cách cấu trúc câu lệnh chặt chẽ nâng tầm chất lượng đầu ra, đồng thời nhận diện giới hạn của AI để luôn kiểm chứng lại kiến thức chuyên môn.</li>
+              <li><strong>Giao tiếp và điều phối dự án nhóm số (Bài 4):</strong> Thành thạo sử dụng công cụ quản lý dự án trực tuyến để phân công nhiệm vụ rõ ràng, theo dõi tiến độ minh bạch và tối ưu hiệu suất nhóm.</li>
+              <li><strong>Sáng tạo nội dung số kết hợp AI tạo sinh (Bài 5):</strong> Biết phối hợp giữa ý tưởng cá nhân với công cụ AI tạo sinh để sản xuất học liệu và sản phẩm truyền thông số trực quan, thẩm mỹ.</li>
+              <li><strong>An toàn số và liêm chính học thuật (Bài 6):</strong> Hình thành bộ nguyên tắc cá nhân rõ ràng trong việc dùng AI minh bạch, bảo mật thông tin và phòng tránh tuyệt đối đạo văn AI.</li>
+            </ul>
+          </article>
+
+          <article class="dream-card reflection-card reveal">
+            <div class="card-top-row">
+              <span class="card-num">03</span>
+              <span class="card-tag">Định hướng Dược học</span>
+            </div>
+            <h3>Điểm tâm đắc, thách thức đã gặp &amp; định hướng áp dụng</h3>
+            <div class="reflection-pillars">
+              <div class="pillar-item">
+                <h4>✿ Điều tâm đắc nhất</h4>
+                <p>Mình rất thích sự thanh lịch, dịu mắt và dễ đọc của bố cục Lookbook kết hợp danh mục Editorial Index — không rối mắt, tập trung trọn vẹn vào chiều sâu nội dung nhưng vẫn giữ được nét mềm mại, tinh tế và dễ thương trong từng chuyển động.</p>
+              </div>
+              <div class="pillar-item">
+                <h4>✦ Thách thức và bài học kinh nghiệm</h4>
+                <p>Thử thách lớn nhất với mình là vừa đảm bảo độ sâu học thuật cho cả 6 bài tập theo chuẩn Mức 4 Rubric, vừa xử lý kỹ thuật để trình xem trước đọc mượt các tệp tài liệu trên nền trang sạch sẽ và không lỗi font tiếng Việt. Qua đó, mình rút ra bài học quan trọng: chuẩn hóa quy ước đặt tên tệp ngay từ đầu và luôn kiểm thử kỹ trên nhiều kích thước màn hình sẽ giúp sản phẩm đạt độ tin cậy cao nhất.</p>
+              </div>
+              <div class="pillar-item">
+                <h4>♡ Kế hoạch áp dụng vào ngành Dược học</h4>
+                <p>Trong tương lai, mình sẽ ứng dụng trực tiếp tư duy cây thư mục để lưu trữ khoa học tài liệu dược lý, quy trình thực hành phòng thí nghiệm và hồ sơ nghiên cứu; dùng các toán tử tìm kiếm nâng cao để tra cứu kịp thời các hướng dẫn điều trị và bài báo y dược quốc tế chính thống; tận dụng AI có trách nhiệm để hỗ trợ tóm tắt tài liệu tham khảo và kiểm tra cấu trúc báo cáo, đồng thời luôn giữ vững sự chuẩn xác và chuẩn mực đạo đức nghề nghiệp ngành Dược.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: CONTACT & CLOSING -->
+    <section class="section" id="lien-he" data-page-section="4" data-page-label="Trang 4 · Liên hệ" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-eyebrow">05 / INQUIRE &amp; CLOSING</div>
+          <h2 class="section-title" id="contact-heading">Let's create something lovely.</h2>
+          <p class="section-lead">Kết nối, trao đổi học thuật hoặc gửi lời góp ý cho hồ sơ học tập của Nguyễn Hương Quyên.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="dream-card contact-info-card reveal">
+            <h3>Thông tin liên hệ</h3>
+            <dl class="contact-dl">
+              <div class="contact-row">
+                <dt>Họ và tên</dt>
+                <dd>Nguyễn Hương Quyên</dd>
+              </div>
+              <div class="contact-row">
+                <dt>Mã sinh viên &amp; Lớp</dt>
+                <dd>26100537 · Lớp VNU1001</dd>
+              </div>
+              <div class="contact-row">
+                <dt>Email</dt>
+                <dd class="email-dd">
+                  <a href="mailto:26100537@vnu.edu.vn">26100537@vnu.edu.vn</a>
+                  <button type="button" class="copy-btn" id="copy-email-btn" data-email="26100537@vnu.edu.vn">Sao chép email</button>
+                </dd>
+              </div>
+              <div class="contact-row">
+                <dt>Trường</dt>
+                <dd>Trường Đại học Y Dược, Đại học Quốc gia Hà Nội (VNU-UMP)</dd>
+              </div>
+            </dl>
+          </div>
+
+          <form class="dream-card contact-form-card reveal" id="contact-form" novalidate="">
+            <h3>Gửi lời nhắn</h3>
+            <div class="field">
+              <label for="sender-name">Họ và tên của bạn</label>
+              <input id="sender-name" name="name" type="text" placeholder="Họ và tên của bạn" required="">
+            </div>
+            <div class="field">
+              <label for="sender-email">Địa chỉ email liên hệ</label>
+              <input id="sender-email" name="email" type="email" placeholder="Địa chỉ email liên hệ" required="">
+            </div>
+            <div class="field">
+              <label for="sender-msg">Lời nhắn</label>
+              <textarea id="sender-msg" name="message" rows="4" placeholder="Lời nhắn hoặc góp ý dành cho Nguyễn Hương Quyên..." required=""></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Gửi lời nhắn</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"></path><path d="M22 2 11 13"></path></svg>
+            </button>
+          </form>
+        </div>
+
+        <!-- Closing Thank-you Letter -->
+        <article class="dream-card closing-card reveal">
+          <div class="closing-eyebrow">5. LỜI KẾT · LỜI CẢM ƠN</div>
+          <h3>Lời cảm ơn</h3>
+          <p>Khép lại trang cuối cùng của hồ sơ học tập này, mình xin gửi lời cảm ơn chân thành và sâu sắc nhất tới quý thầy, cô giảng dạy học phần Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo tại Đại học Quốc gia Hà Nội. Cảm ơn thầy, cô đã tận tâm truyền đạt những tri thức thiết thực, định hướng phương pháp học tập hiện đại và giúp sinh viên chúng mình hình thành ý thức sử dụng công nghệ số cùng Trí tuệ nhân tạo một cách chủ động, sáng tạo và đầy trách nhiệm.</p>
+          <p>Mình cũng xin trân trọng cảm ơn thầy, cô đã dành thời gian quý báu để đọc qua từng mục hồ sơ và xem xét những sản phẩm thực hành mà mình đã đặt nhiều tâm huyết thực hiện trong suốt học kỳ. Hồ sơ này chắc chắn vẫn còn những điểm có thể trau chuốt thêm, và mình luôn sẵn lòng lắng nghe mọi lời nhận xét, góp ý để tiếp tục học hỏi, không ngừng hoàn thiện cả chuyên môn Dược học lẫn năng lực công nghệ số trên chặng đường phía trước.</p>
+          <div class="closing-signature">
+            <span>Trân trọng,</span>
+            <strong>Nguyễn Hương Quyên</strong>
+            <small>MSSV 26100537 · Ngành Dược học · VNU-UMP</small>
+          </div>
+        </article>
+      </div>
+    </section>
+    <div class="container">
+      <div class="page-bottom-pager" id="page-bottom-pager">
+        <button type="button" class="page-nav-btn" id="bottom-prev-btn" disabled>← Trang trước</button>
+        <span id="page-indicator-text" style="font-weight:600;font-size:0.9rem;color:#4a3538;">Trang 1 / 4 · Giới thiệu &amp; Kỹ năng</span>
+        <button type="button" class="page-nav-btn" id="bottom-next-btn">Trang sau →</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 <strong>Nguyễn Hương Quyên</strong> · Hồ sơ học tập VNU1001 · VNU-UMP</p>
+      <a href="#gioi-thieu" class="back-top">Về đầu trang ↑</a>
+    </div>
+  </footer>
+
+  <!-- PDF Preview Modal -->
+  <div class="pdf-modal" id="pdf-modal" role="dialog" aria-modal="true" aria-labelledby="pdf-modal-title" hidden="">
+    <div class="pdf-backdrop" data-close-modal=""></div>
+    <div class="pdf-dialog">
+      <div class="pdf-header">
+        <div>
+          <span class="pdf-eyebrow" id="pdf-modal-code">BT1-T1,2-26100537-NguyenHuongQuyen</span>
+          <h3 id="pdf-modal-title">01 — Máy tính và các thiết bị ngoại vi (Tuần 1–2)</h3>
+        </div>
+        <div class="pdf-header-actions">
+          <a id="pdf-modal-download" class="btn btn-primary btn-xs" href="https://nguyenhuongquyen.web.app/files/BT1-T1%2C2-26100537-nguyenhuongquyen.pdf" download="BT1-T1,2-26100537-nguyenhuongquyen.pdf">Tải về PDF</a>
+          <a id="pdf-modal-newtab" class="btn btn-soft btn-xs" href="https://nguyenhuongquyen.web.app/files/BT1-T1%2C2-26100537-nguyenhuongquyen.pdf" target="_blank" rel="noopener noreferrer">Mở tab mới ↗</a>
+          <button type="button" class="modal-close" data-close-modal="" aria-label="Đóng cửa sổ xem trước">✕</button>
+        </div>
+      </div>
+      <div class="modal-detail-block" id="modal-detail-block" hidden="">
+        <h4>Mục tiêu bài tập</h4>
+        <p id="modal-goal"></p>
+        <h4>Tóm tắt quá trình thực hiện (Chuẩn Mức 4 Rubric)</h4>
+        <p id="modal-summary"></p>
+        <h4>Sản phẩm cuối cùng đính kèm</h4>
+        <p id="modal-deliverable"></p>
+      </div>
+      <div class="pdf-body">
+        <iframe id="pdf-iframe" title="Xem trước tài liệu PDF" src="./Nguyễn Hương Quyên — Hồ sơ học tập · VNU-UMP_files/saved_resource.html"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./Nguyễn Hương Quyên — Hồ sơ học tập · VNU-UMP_files/app.js.tải xuống" defer=""></script>
+  <script>
+    // Tự mở modal xem trước PDF + hiển thị đầy đủ Mục tiêu / Quá trình / Sản phẩm (hoạt động độc lập kể cả khi thiếu app.js)
+    document.addEventListener('DOMContentLoaded', function () {
+      const cards = Array.from(document.querySelectorAll('.project-card'));
+      const modal = document.getElementById('pdf-modal');
+      const block = document.getElementById('modal-detail-block');
+      const goalEl = document.getElementById('modal-goal');
+      const sumEl = document.getElementById('modal-summary');
+      const delivEl = document.getElementById('modal-deliverable');
+      const codeEl = document.getElementById('pdf-modal-code');
+      const titleEl = document.getElementById('pdf-modal-title');
+      const dlEl = document.getElementById('pdf-modal-download');
+      const newTabEl = document.getElementById('pdf-modal-newtab');
+      const iframeEl = document.getElementById('pdf-iframe');
+      if (!modal || !cards.length) return;
+
+      function closeModal() {
+        modal.hidden = true;
+        modal.classList.remove('is-open');
+        document.body.style.overflow = '';
+        if (iframeEl) iframeEl.src = 'about:blank';
+      }
+
+      function openPreview(idx) {
+        const card = cards[idx];
+        if (!card) return;
+
+        // Điền nội dung văn bản (Mục tiêu / Quá trình / Sản phẩm)
+        if (goalEl) goalEl.textContent = card.dataset.goal || '';
+        if (sumEl) sumEl.textContent = card.dataset.summary || '';
+        if (delivEl) delivEl.textContent = card.dataset.deliverable || '';
+        if (block) {
+          block.hidden = !(card.dataset.goal || card.dataset.summary || card.dataset.deliverable);
+        }
+
+        // Lấy thông tin mã bài, tiêu đề và link PDF từ thẻ dự án
+        const code = card.querySelector('.project-code')?.textContent?.trim() || '';
+        const title = card.querySelector('h3')?.textContent?.trim() || '';
+        const week = card.querySelector('.cover-week')?.textContent?.trim() || '';
+        const dlAnchor = card.querySelector('a[download]');
+        const dlLink = dlAnchor ? dlAnchor.getAttribute('href') : '';
+        const dlName = dlAnchor ? dlAnchor.getAttribute('download') : '';
+
+        if (codeEl) codeEl.textContent = code;
+        if (titleEl) titleEl.textContent = week ? (title + ' (' + week + ')') : title;
+        if (dlEl && dlLink) {
+          dlEl.href = dlLink;
+          dlEl.download = dlName || '';
+        }
+        if (newTabEl && dlLink) {
+          newTabEl.href = dlLink;
+        }
+        if (iframeEl && dlLink) {
+          iframeEl.src = dlLink;
+        }
+
+        // Mở modal ngay lập tức
+        modal.hidden = false;
+        modal.classList.add('is-open');
+        document.body.style.overflow = 'hidden';
+      }
+
+      document.querySelectorAll('[data-preview-idx]').forEach(function (btn) {
+        btn.addEventListener('click', function (e) {
+          e.preventDefault();
+          const idx = Number(btn.getAttribute('data-preview-idx'));
+          openPreview(idx);
+        });
+      });
+
+      document.querySelectorAll('[data-close-modal]').forEach(function (el) {
+        el.addEventListener('click', function (e) {
+          e.preventDefault();
+          closeModal();
+        });
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && !modal.hidden) {
+          closeModal();
+        }
+      });
+    });
+  </script>
+
+
+  <script>
+    // Chia trang 1 -> 2 -> 3 -> 4 (mặc định bật chế độ từng trang, có thể chuyển sang cuộn liền mạch)
+    document.addEventListener('DOMContentLoaded', function () {
+      const totalPages = 4;
+      const pageTitles = {
+        1: 'Trang 1 / 4 · Giới thiệu & Kỹ năng',
+        2: 'Trang 2 / 4 · Dự án (Bài 1 – Bài 6)',
+        3: 'Trang 3 / 4 · Tổng kết',
+        4: 'Trang 4 / 4 · Liên hệ & Lời kết'
+      };
+      const sections = Array.from(document.querySelectorAll('[data-page-section]'));
+      const tabBtns = Array.from(document.querySelectorAll('[data-goto-page]'));
+      const modeBtn = document.getElementById('toggle-page-mode');
+      const prevBtns = [document.getElementById('prev-page-btn'), document.getElementById('bottom-prev-btn')].filter(Boolean);
+      const nextBtns = [document.getElementById('next-page-btn'), document.getElementById('bottom-next-btn')].filter(Boolean);
+      const indicator = document.getElementById('page-indicator-text');
+
+      let currentPage = 1;
+      let pagedMode = true;
+
+      function syncUI(shouldScroll) {
+        document.body.classList.toggle('is-paged-mode', pagedMode);
+        if (modeBtn) {
+          modeBtn.classList.toggle('is-paged', pagedMode);
+          modeBtn.textContent = pagedMode ? 'Chế độ: Từng trang' : 'Chế độ: Cuộn liền';
+        }
+
+        sections.forEach(function (sec) {
+          const p = Number(sec.getAttribute('data-page-section'));
+          sec.classList.toggle('is-current-page', !pagedMode || p === currentPage);
+          if (!pagedMode || p === currentPage) {
+            sec.querySelectorAll('.reveal').forEach(function (el) {
+              el.classList.add('is-visible');
+            });
+          }
+        });
+
+        tabBtns.forEach(function (btn) {
+          const p = Number(btn.getAttribute('data-goto-page'));
+          btn.classList.toggle('is-active', p === currentPage);
+        });
+
+        prevBtns.forEach(function (b) { b.disabled = currentPage <= 1; });
+        nextBtns.forEach(function (b) { b.disabled = currentPage >= totalPages; });
+        if (indicator) indicator.textContent = pageTitles[currentPage] || ('Trang ' + currentPage + ' / ' + totalPages);
+
+        if (shouldScroll) {
+          const targetTop = pagedMode ? 0 : (sections.find(function (s) { return Number(s.getAttribute('data-page-section')) === currentPage; })?.offsetTop || 0) - 80;
+          window.scrollTo({ top: Math.max(0, targetTop), behavior: 'smooth' });
+        }
+      }
+
+      function goToPage(p) {
+        currentPage = Math.max(1, Math.min(totalPages, Number(p) || 1));
+        syncUI(true);
+      }
+
+      tabBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          goToPage(btn.getAttribute('data-goto-page'));
+        });
+      });
+
+      prevBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () { goToPage(currentPage - 1); });
+      });
+      nextBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () { goToPage(currentPage + 1); });
+      });
+
+      if (modeBtn) {
+        modeBtn.addEventListener('click', function () {
+          pagedMode = !pagedMode;
+          syncUI(false);
+        });
+      }
+
+      // Hook internal nav links (#gioi-thieu, #ky-nang, #du-an, #tong-ket, #lien-he) to switch page cleanly
+      const anchorToPage = {
+        '#gioi-thieu': 1,
+        '#ve-ban-than': 1,
+        '#ky-nang': 1,
+        '#du-an': 2,
+        '#tong-ket': 3,
+        '#lien-he': 4
+      };
+      document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+        const href = a.getAttribute('href');
+        if (anchorToPage[href]) {
+          a.addEventListener('click', function (e) {
+            if (!pagedMode) return;
+            e.preventDefault();
+            currentPage = anchorToPage[href];
+            syncUI(false);
+            const targetEl = document.querySelector(href);
+            if (targetEl) {
+              targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            } else {
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+          });
+        }
+      });
+
+      syncUI(false);
+    });
+  </script>
+</body></html>
